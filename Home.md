@@ -1,4 +1,4 @@
-Karten Animato
+Karten Animator
 ______________
 
 Das ist eine Kartenfahrt Animation. Gib eine Startstadt und Zielstadt an und lasse dir den Weg auf der Karte animieren. 
